@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuentro de Saberes - Invitación Grupo Zafiro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, .serif {
+            font-family: 'Crimson Pro', serif;
+        }
+        .bg-warm {
+            background-color: #fdfaf6;
+            background-image: url("https://www.transparenttextures.com/patterns/cream-paper.png");
+        }
+        /* Filtro estilo Salgado: Blanco y negro con tono sepia muy sutil, alto contraste */
+        .salgado-filter {
+            filter: grayscale(1) contrast(1.2) brightness(0.8) sepia(0.15);
+            transition: filter 0.5s ease;
+        }
+        .fade-in {
+            animation: fadeIn 1.5s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hero-image-container {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+        }
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.7));
+            z-index: 10;
+        }
+        /* Ajuste de zoom y posición para resaltar el rostro */
+        .zoom-focus {
+            object-fit: cover;
+            object-position: center 25%; /* Ajusta para subir o bajar el encuadre del rostro */
+            transform: scale(1.1); /* Efecto de acercamiento suave */
+        }
+    </style>
+</head>
+<body class="bg-warm text-stone-800">
+
+    <!-- Hero Section -->
+    <header class="relative h-[85vh] flex items-center justify-center text-center overflow-hidden bg-black">
+        <div class="hero-overlay"></div>
+        <div class="hero-image-container">
+            <!-- Imagen actualizada del link de referencia con enfoque en el rostro -->
+            <img src="https://lh3.googleusercontent.com/d/1g4uUtFdqd1xmv2eawHbHjpxYnAe4HkGg" alt="Mujer anciana sabia" class="w-full h-full salgado-filter zoom-focus">
+        </div>
+        <div class="relative z-20 px-6 fade-in">
+            <span class="text-amber-400 uppercase tracking-[0.4em] text-xs md:text-sm font-bold mb-4 block drop-shadow-md">Una invitación desde el corazón</span>
+            <h1 class="text-5xl md:text-8xl text-white mb-6 drop-shadow-2xl">Grupo Zafiro:<br>Guardianes de la Memoria</h1>
+            <p class="text-xl md:text-2xl text-stone-200 max-w-2xl mx-auto font-light italic drop-shadow-lg">
+                "Donde la experiencia se vuelve palabra y la tradición se hace vida."
+            </p>
+        </div>
+    </header>
+
+    <!-- El Valor de la Experiencia -->
+    <section class="py-20 container mx-auto px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <i class="fas fa-feather-alt text-amber-600 text-4xl mb-6"></i>
+            <h2 class="text-4xl md:text-5xl font-bold mb-8 text-stone-900">El Valor de sus Saberes</h2>
+            <p class="text-lg md:text-xl text-stone-600 leading-relaxed mb-10">
+                En <strong>Turistea with Us</strong>, entendemos que la verdadera riqueza de nuestro barrio El Rincón no está en sus calles, sino en las historias que ustedes guardan. Reconocemos en nuestros adultos mayores el <strong>conocimiento de toda una vida</strong>: ese hilo invisible que une nuestro pasado con el futuro que estamos construyendo.
+            </p>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-amber-500">
+                    <h4 class="font-bold text-stone-900 mb-2 italic">Mitos y Ritos</h4>
+                    <p class="text-sm text-stone-500">Sus relatos sobre los orígenes y las costumbres que nos dan identidad.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-amber-500">
+                    <h4 class="font-bold text-stone-900 mb-2 italic">Migración Interna</h4>
+                    <p class="text-sm text-stone-500">La historia de cómo llegaron desde sus regiones para florecer en Suba.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-amber-500">
+                    <h4 class="font-bold text-stone-900 mb-2 italic">Legado Vivo</h4>
+                    <p class="text-sm text-stone-500">El poder de la tradición oral que guía a las nuevas generaciones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Invitación al Círculo y la Olla -->
+    <section class="py-20 bg-stone-900 text-stone-100">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-16">
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1594910357428-d292165e49f1?q=80&w=1000&auto=format&fit=crop" alt="Olla Comunitaria" class="rounded-3xl shadow-2xl salgado-filter">
+            </div>
+            <div class="md:w-1/2">
+                <span class="text-amber-500 font-bold uppercase tracking-widest text-sm">Nuestro Gran Encuentro</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-6">La Cartografía del Corazón</h2>
+                <p class="text-stone-300 mb-6 text-lg">
+                    Queremos invitarlos a un ejercicio colaborativo y fraternal. No se trata de una reunión formal, sino de un <strong>Círculo de Palabra</strong> donde el tema central es nuestra identidad.
+                </p>
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 rounded-full bg-amber-600/20 border border-amber-500 flex items-center justify-center flex-shrink-0 text-amber-500">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold">Olla Comunitaria</h4>
+                            <p class="text-stone-400 text-sm">Traigamos cada quien una parte de lo que va para la olla. Cocinaremos juntos mientras compartimos la mesa.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 rounded-full bg-amber-600/20 border border-amber-500 flex items-center justify-center flex-shrink-0 text-amber-500">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold">Echar Risa y Compartir</h4>
+                            <p class="text-stone-400 text-sm">Un día de fraternidad, cuentos, risas y la alegría de sabernos comunidad unida por el afecto.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 rounded-full bg-amber-600/20 border border-amber-500 flex items-center justify-center flex-shrink-0 text-amber-500">
+                            <i class="fas fa-microphone-alt"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold">Registro de la Palabra</h4>
+                            <p class="text-stone-400 text-sm">Con su permiso, grabaremos estos relatos para que no se pierdan en el tiempo y sigan vivos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ¿Qué aportamos cada uno? -->
+    <section class="py-20 container mx-auto px-6 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Un Ejercicio de Fraternidad</h2>
+        <p class="text-stone-600 mb-12 max-w-xl mx-auto">Nuestra comunidad se articula cuando todos ponemos un granito de arena.</p>
+        
+        <div class="max-w-3xl mx-auto bg-white p-10 rounded-3xl border border-stone-200 shadow-xl">
+            <h3 class="text-2xl font-bold mb-6 text-amber-800 italic">"Para la olla y para el alma"</h3>
+            <div class="grid md:grid-cols-2 gap-8 text-left">
+                <div class="bg-amber-50 p-6 rounded-xl">
+                    <p class="font-bold text-stone-900 mb-2 uppercase text-xs tracking-widest">Lo que aportamos:</p>
+                    <ul class="space-y-2 text-sm">
+                        <li><i class="fas fa-seedling text-amber-600 mr-2"></i> Un ingrediente para el sancocho.</li>
+                        <li><i class="fas fa-heart text-amber-600 mr-2"></i> Un recuerdo de su infancia o región.</li>
+                        <li><i class="fas fa-smile text-amber-600 mr-2"></i> Las ganas de pasar un buen rato.</li>
+                    </ul>
+                </div>
+                <div class="bg-amber-50 p-6 rounded-xl">
+                    <p class="font-bold text-stone-900 mb-2 uppercase text-xs tracking-widest">Lo que recibimos:</p>
+                    <ul class="space-y-2 text-sm">
+                        <li><i class="fas fa-sun text-amber-600 mr-2"></i> Calor de hogar y comunidad.</li>
+                        <li><i class="fas fa-hand-holding-heart text-amber-600 mr-2"></i> Reconocimiento a su legado.</li>
+                        <li><i class="fas fa-star text-amber-600 mr-2"></i> Un nuevo capítulo para nuestra historia.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-10">
+                <a href="https://wa.me/573208734659?text=Hola,%20yo%20soy%20del%20Grupo%20Zafiro%20y%20me%20gustaría%20confirmar%20mi%20participación%20en%20el%20Círculo%20de%20Palabra" target="_blank" class="inline-block bg-amber-700 text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-amber-800 transition shadow-lg">
+                    Confirmar mi lugar en la mesa
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- El Compromiso Turistea -->
+    <section class="py-20 bg-stone-100">
+        <div class="container mx-auto px-6 text-center max-w-3xl">
+            <h3 class="text-3xl font-bold mb-6 italic text-stone-800">¿Por qué es importante para nosotros?</h3>
+            <p class="text-stone-600 leading-relaxed">
+                Ustedes son el cimiento de Turistea with Us. No queremos hacer turismo sin alma; queremos que el mundo conozca el valor de sus vivencias. Al participar, no solo nos ayudan a crear una cartografía, nos ayudan a **dignificar la historia de El Rincón** y a demostrar que la sabiduría no tiene fecha de vencimiento.
+            </p>
+            <div class="mt-8 flex justify-center gap-4">
+                <div class="text-amber-600"><i class="fas fa-circle text-[8px]"></i></div>
+                <div class="text-amber-600"><i class="fas fa-circle text-[8px]"></i></div>
+                <div class="text-amber-600"><i class="fas fa-circle text-[8px]"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Simple -->
+    <footer class="py-12 bg-white border-t border-stone-200">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex items-center justify-center space-x-2 mb-4">
+                <i class="fas fa-map-marked-alt text-amber-700"></i>
+                <span class="font-bold tracking-widest text-stone-800 uppercase">TURISTEA WITH US</span>
+            </div>
+            <p class="text-stone-500 text-sm italic mb-4">Esperamos verlos pronto para compartir la palabra y la vida.</p>
+            <div class="flex justify-center space-x-6">
+                <a href="https://wa.me/573208734659" class="text-stone-400 hover:text-amber-600 transition"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/turisteawithus?igsh=MWZtZjI5Nml2enV0Mg%3D%3D" class="text-stone-400 hover:text-amber-600 transition"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
